@@ -59,7 +59,7 @@ The following plugins must be installed on your server:
 <th scope="col" width="3%"> Since
 </th></tr>
 <tr>
-<th scope="row"> <a href="/jb-aero/CHTag/wiki/player_tagged" title="CHTag/player_tagged">player_tagged</a>
+<th scope="row"> <b>player_tagged</b>
 </th>
 <td> This event is called when a player (and their name tag) comes into view of another, but only if you have TagAPI installed.
 </td>
