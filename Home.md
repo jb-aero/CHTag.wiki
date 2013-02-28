@@ -1,11 +1,11 @@
 ***
 ## Requirements
 The following plugins must be installed on your server:
-* [CommandHelper](http://build.sk89q.com/job/CommandHelper/)([wget](http://build.sk89q.com/job/CommandHelper/lastSuccessfulBuild/artifact/target/commandhelper-3.3.1-SNAPSHOT.jar))
-* [TagAPI](http://dev.bukkit.org/server-mods/tag/)([wget](http://dev.bukkit.org/media/files/675/329/TagAPI.jar))
+* [CommandHelper](http://build.sk89q.com/job/CommandHelper/) ([wget](http://build.sk89q.com/job/CommandHelper/lastSuccessfulBuild/artifact/target/commandhelper-3.3.1-SNAPSHOT.jar))
+* [TagAPI](http://dev.bukkit.org/server-mods/tag/) ([wget](http://dev.bukkit.org/media/files/675/329/TagAPI.jar))
 
 ## Installation
-1. [Download the extension](http://build.zeoldcraft.com/job/CHTag/)([wget](http://build.zeoldcraft.com/job/CHTag/lastSuccessfulBuild/artifact/target/chtag-1.0.jar))
+1. [Download the extension](http://build.zeoldcraft.com/job/CHTag/) ([wget](http://build.zeoldcraft.com/job/CHTag/lastSuccessfulBuild/artifact/target/chtag-1.0.jar))
 2. Place the jar in plugins/CommandHelper/extensions
 
 ## API
