@@ -67,7 +67,7 @@ The following plugins must be installed on your server:
 </td>
 <td> <b>player</b>: The player who will see the name tag<br/><b>tagged</b>: The player who will have the tag over their head<br/><b>tag</b>: the tag that will be over the tagged player<br/><b>modified</b>: boolean of if the tag has already been changed
 </td>
-<td> <b>tag</b>
+<td> <b>tag</b>: This accepts colors, but the total length must be no more than 16 characters. Changing the name will also change the skin of the tagged player to the skin of whoever you changed it to, due to skins being handled by the client.
 </td>
 <td> 3.3.1
 </td></tr></table>
