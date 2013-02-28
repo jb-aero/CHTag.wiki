@@ -1,16 +1,15 @@
-
 ***
-# Requirements
+## Requirements
 The following plugins must be installed on your server:
 * [CommandHelper](http://build.sk89q.com/job/CommandHelper/lastSuccessfulBuild/artifact/target/commandhelper-3.3.1-SNAPSHOT.jar) 
 * [TagAPI](http://dev.bukkit.org/media/files/675/329/TagAPI.jar)
 
-# Installation
+## Installation
 1. [Download the extension](http://build.zeoldcraft.com/job/CHTag/lastSuccessfulBuild/artifact/target/chtag-1.0.jar)
 2. Place the jar in plugins/CommandHelper/extensions
 
-# API
-## Function
+## API
+### Function
 <table width="100%" cellspacing="1" cellpadding="1" border="1" class="wikitable">
 <tr>
 <th scope="col" width="6%"> Function Name
@@ -44,9 +43,9 @@ The following plugins must be installed on your server:
 </td>
 <td> <div style="background-color: green; font-weight: bold; text-align: center;">Yes</div>
 </td></tr></table>
-## Event
+### Event
 
-# Credits
+## Credits
 [LadyCailin](https://github.com/wraithguard01): writing CommandHelper
 
 [mbaxter](https://github.com/mbax): writing TagAPI and being such a helpful/friendly member of the plugin community
