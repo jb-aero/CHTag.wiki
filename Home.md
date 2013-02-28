@@ -27,7 +27,7 @@ The following plugins must be installed on your server:
 <th scope="col" width="5%"> Restricted
 </th></tr>
 <tr id="tag_refresh">
-<th scope="row"> <a href="/wiki/CommandHelper/Staged/API/has_permission" title="CHTag/tag_refresh">tag_refresh</a>
+<th scope="row"> <a href="/jb-aero/CHTag/wiki/tag_refresh" title="CHTag/tag_refresh">tag_refresh</a>
 </th>
 <td> void
 </td>
@@ -44,6 +44,33 @@ The following plugins must be installed on your server:
 <td> <div style="background-color: green; font-weight: bold; text-align: center;">Yes</div>
 </td></tr></table>
 ### Event
+<table width="100%" cellspacing="1" cellpadding="1" border="1" class="wikitable">
+<tr>
+<th scope="col" width="7%"> Event Name
+</th>
+<th scope="col" width="36%"> Description
+</th>
+<th scope="col" width="18%"> Prefilters
+</th>
+<th scope="col" width="18%"> Event Data
+</th>
+<th scope="col" width="18%"> Mutable Fields
+</th>
+<th scope="col" width="3%"> Since
+</th></tr>
+<tr>
+<th scope="row"> <a href="/jb-aero/CHTag/wiki/player_tagged" title="CHTag/player_tagged">player_tagged</a>
+</th>
+<td> This event is called when a player (and their name tag) comes into view of another, but only if you have TagAPI installed.
+</td>
+<td> <b>player</b>: <a href="http://wiki.sk89q.com/wiki/CommandHelper/Events/Prefilters#Macro" title="CommandHelper/Events/Prefilters">Macro</a><br/><b>tagged</b>: <a href="http://wiki.sk89q.com/wiki/CommandHelper/Events/Prefilters#Macro" title="CommandHelper/Events/Prefilters">Macro</a>
+</td>
+<td> <b>player</b>: The player who will see the name tag<br/><b>tagged</b>: The player who will have the tag over their head<br/><b>tag</b>: the tag that will be over the tagged player<br/><b>modified</b>: boolean of if the tag has already been changed
+</td>
+<td> <b>tag</b>
+</td>
+<td> 3.3.1
+</td></tr></table>
 
 ## Credits
 [LadyCailin](https://github.com/wraithguard01): writing CommandHelper
