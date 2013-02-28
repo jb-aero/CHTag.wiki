@@ -30,7 +30,7 @@ The following plugins must be installed on your server:
 </th>
 <td> void
 </td>
-<td> <strong>[</strong>player, <strong>[</strong>player<strong>]</strong><strong>]</strong>|<strong>[</strong>player, <strong>[</strong>array<strong>]</strong><strong>]</strong>
+<td> <strong>[</strong>player, <strong>[</strong>player<strong>]</strong><strong>]</strong> <hr/> <strong>[</strong>player, <strong>[</strong>array<strong>]</strong><strong>]</strong>
 </td>
 <td> <a href="http://wiki.sk89q.com/wiki/CommandHelper/Exceptions#InvalidPluginException" title="CommandHelper/Exceptions">InsufficientPermissionException</a><br/>
 <p><a href="http://wiki.sk89q.com/wiki/CommandHelper/Exceptions#PlayerOfflineException" title="CommandHelper/Exceptions">PlayerOfflineException</a>
