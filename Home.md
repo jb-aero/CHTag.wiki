@@ -73,7 +73,7 @@ The following plugins must be installed on your server:
 </td></tr></table>
 
 ## Credits
-[LadyCailin](https://github.com/wraithguard01): writing CommandHelper
+[LadyCailin](https://github.com/LadyCailin): writing CommandHelper
 
 [mbaxter](https://github.com/mbax): writing TagAPI and being such a helpful/friendly member of the plugin community
 
