@@ -78,4 +78,6 @@ The following plugins must be installed on your server:
 
 [mbaxter](https://github.com/mbax): writing TagAPI and being such a helpful/friendly member of the plugin community
 
-[Zeoldcraft](http://zeoldcraft.com/): hosting [extensions](http://build.zeoldcraft.com/) and being an amazing server
+[Letsbuild](http://letsbuild.net/): hosting [extensions](https://letsbuild.net/jenkins/) and providing much of the feedback and feature requests that drive the CommandHelper community
+
+[md_5](https://github.com/md-5): continuing Bukkit with Spigot and continuing TagAPI with iTag, and the hundreds of other things he's done to keep "bukkit" servers working.
